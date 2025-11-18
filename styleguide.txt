@@ -1,0 +1,197 @@
+Theme: Brutalist minimalism, high contrast, ruthless clarity.
+
+🎨 1. COLOR SYSTEM
+Primary
+
+Midnight Graphite — #1A1A1D
+Use for background, hero sections, navbars. Creates dominance.
+
+Electric Slate — #2E3440
+Panels, card backgrounds, dashboard sidebar.
+
+Accents (Alex Becker Vibes)
+
+Ice Blue — #8FBCFF
+Primary CTA, link color, subtle neon highlights.
+
+Soft Cyan Glow — #5EE3E0
+Secondary CTA, hover states, lines + borders with glow.
+
+UI Grays
+
+Cloud Gray — #ECEDEF (text on dark backgrounds, card tops)
+
+Silver Mist — #C5C7CC (inactive components, subtle dividers)
+
+Charcoal Tint — #242628 (shadows, overlays)
+
+Functional
+
+Success — #3CC876
+
+Warning — #FFC55A
+
+Error — #FF6B6B
+
+🔠 2. TYPOGRAPHY (Becker Minimal)
+Headings (Bold, Loud, Masculine)
+
+Font: Inter Extra Bold or Bebas Neue
+Tracking: -1%
+Use: Hero messages, CTAs, section headers.
+Style:
+
+All caps for impact-heavy headlines (Becker style).
+
+No italics, no script fonts.
+
+Body Text
+
+Font: Inter Medium
+Size: 15–17px
+Line Height: 1.5–1.7
+Tone: Authoritative, declarative, no fluff.
+
+Microcopy
+
+Font: Inter Regular
+Size: 12–13px
+Use: Tooltips, label text, metrics, stats.
+
+🧩 3. COMPONENT STYLE GUIDE
+Buttons
+Primary CTA
+
+Background: #8FBCFF (Ice Blue)
+
+Text: #1A1A1D
+
+Radius: 6px
+
+Font: Inter Bold
+
+Hover: Slight cyan glow (#5EE3E0)
+
+Shadow: 0 0 12px rgba(95, 227, 224, 0.30)
+
+Message Examples (Becker tone):
+
+“Get Started — Stop Guessing.”
+
+“Launch Your Store.”
+
+“Take Control.”
+
+Secondary CTA
+
+Outline: #5EE3E0 (thin, 1.5px)
+
+Background: Transparent
+
+Hover: light neon inner glow
+
+🧱 4. LAYOUT + STRUCTURE
+Spacing
+
+Massive breathing room.
+Becker designs are EMPTY on purpose.
+
+Vertical rhythm: 80px between sections
+
+Horizontal padding: 24–32px
+
+Keep elements oversized and simple.
+
+Sections Style
+HERO
+
+Black or Midnight background
+
+One brutal headline
+
+Subheadline with absolute clarity
+
+One CTA
+
+One minimalist vector (no bubbly illustrations)
+
+Example (Becker tone):
+
+BUILD. SCALE. DOMINATE.
+Stop running a marketplace that looks like it was built in 2012.
+
+FEATURES
+
+3–4 cards
+
+Icons: Thin outline, monochrome, minimalist
+
+Descriptions short, decisive, not fluffy
+
+DASHBOARD PREVIEW
+
+Dark panel
+
+Ice Blue accents
+
+Focus on metrics, simplicity, authority
+
+FOOTER
+
+Darkest shade (#1A1A1D)
+
+Monochrome logo
+
+Minimal links
+
+No legal jargon walls
+
+🎛 5. MOTION + INTERACTIVITY
+Hover Rules
+
+Fast transitions (150ms)
+
+Slight scale (1.02× for buttons/cards)
+
+Neon-cyan glow on hover, but subtle — not nightclub.
+
+Scrolling
+
+Keep the site feeling snappy and high-performance.
+
+No parallax junk.
+
+No excessive animations.
+
+🧿 6. IMAGERY STYLE
+For a Becker-inspired site:
+
+High-contrast mockups
+
+Dark backgrounds
+
+White neon outlines
+
+Product screenshots with cyan glow borders
+
+No smiling stock models (Becker hates them)
+
+Think FUTURISTIC MILITARY MEETS SOFTWARE UI.
+
+🔥 7. BRAND VOICE & COPY (Becker Tone)
+
+Direct
+
+Ruthless clarity
+
+No buzzwords
+
+No padding
+
+No “We’re passionate…”
+
+More “This works. Use it.”
+
+Example:
+
+“Stop wasting time on platforms built by people who never sold anything. This marketplace is engineered for growth, speed, and control.”
